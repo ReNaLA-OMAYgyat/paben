@@ -1,0 +1,99 @@
+/* Simple and Minimalist Hover Effects */
+
+/* Base hover effect for all images */
+img {
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+/* Subtle scale effect for images */
+img:hover {
+  transform: scale(1.02);
+  filter: brightness(1.05);
+}
+
+/* Minimal shadow effect */
+img {
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+img:hover {
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* Prestasi section card hover */
+.prestasi-card {
+  transition: all 0.3s ease;
+  border: 1px solid transparent;
+}
+
+.prestasi-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  border-color: #e5e7eb;
+}
+
+/* Image wrapper for consistent hover */
+.image-wrapper {
+  position: relative;
+  overflow: hidden;
+  border-radius: 0.5rem;
+}
+
+.image-wrapper img {
+  width: 100%;
+  height: auto;
+  transition: all 0.3s ease;
+}
+
+.image-wrapper:hover img {
+  transform: scale(1.03);
+  filter: brightness(1.08);
+}
+
+/* Subtle overlay effect */
+.image-wrapper::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(255, 255, 255, 0);
+  transition: background 0.3s ease;
+}
+
+.image-wrapper:hover::after {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+/* Clean card hover for prestasi section */
+.card-hover {
+  transition: all 0.3s ease;
+}
+
+.card-hover:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* Specific hover for karya images */
+.karya-img {
+  transition: all 0.3s ease;
+  border-radius: 0.5rem;
+}
+
+.karya-img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+}
+
+/* Minimal fade effect */
+.fade-hover {
+  opacity: 0.9;
+  transition: opacity 0.3s ease;
+}
+
+.fade-hover:hover {
+  opacity: 1;
+}

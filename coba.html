@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fatan</title>
+
+    <!-- Tailwind via CDN (JIT, minimal overhead) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- AOS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+
+    <style>
+      :root {
+        --radius: 1rem;
+      }
+      body {
+        @apply antialiased bg-gradient-to-br from-[#b22222] to-[#0f0f0f] text-gray-100 font-sans;
+      }
+      /* subtle backdrop for navbar */
+      .backdrop-blur-bg {
+        background: rgba(255, 255, 255, 0.04);
+        backdrop-filter: blur(12px);
+      }
+    </style>
+  </head>
+  <body class="min-h-screen">
+    <!-- Navbar -->
+    <header class="sticky top-4 z-30 mx-4">
+      <div
+        class="backdrop-blur-bg rounded-2xl flex items-center justify-between px-6 py-4 shadow-lg"
+      >
+        <div class="flex items-center gap-2 text-white font-semibold text-lg">
+          <span>Nala</span><span class="text-base">📸</span>
+        </div>
+        <nav class="flex gap-8 text-sm font-medium">
+          <a href="#About" class="relative group">
+            About
+            <span
+              class="block h-[2px] bg-red-500 scale-x-0 group-hover:scale-x-100 transition-transform origin-left mt-1"
+            ></span>
+          </a>
+          <a href="#Prestasi" class="relative group">
+            Prestasi
+            <span
+              class="block h-[2px] bg-red-500 scale-x-0 group-hover:scale-x-100 transition-transform origin-left mt-1"
+            ></span>
+          </a>
+          <a href="#Projek" class="relative group">
+            Projek
+            <span
+              class="block h-[2px] bg-red-500 scale-x-0 group-hover:scale-x-100 transition-transform origin-left mt-1"
+            ></span>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container mx-auto px-4 py-10 space-y-16">
+      <!-- About -->
+      <section
+        id="About"
+        class="grid md:grid-cols-2 gap-10 items-center bg-white/5 rounded-2xl p-8"
+        data-aos="fade-up"
+      >
+        <div class="space-y-4">
+          <div
+            class="inline-block px-3 py-1 bg-red-600/20 text-red-300 text-xs font-semibold rounded-full uppercase tracking-wide"
+          >
+            Tentang Saya
+          </div>
+          <h1 class="text-3xl font-bold">Fatan Nur Rizqi</h1>
+          <p class="text-base leading-relaxed">
+            Pelajar SMK Yadika Soreang jurusan PPL yang gemar berkarya di bidang
+            desain, coding, dan game. Setiap proyek adalah langkah belajar; aku
+            mencoba menggabungkan estetika dan fungsi untuk menciptakan
+            pengalaman yang bermakna.
+          </p>
+        </div>
+        <div class="flex justify-center" data-aos="zoom-in">
+          <div
+            class="rounded-2xl overflow-hidden shadow-2xl max-w-[360px] w-full"
+          >
+            <img
+              src="fortuna.png"
+              alt="Foto Fatan"
+              loading="lazy"
+              class="w-full h-auto object-cover"
+            />
+          </div>
+        </div>
+      </section>
+
+      <!-- Prestasi -->
+      <section id="Prestasi" class="space-y-8">
+        <div class="text-center" data-aos="fade-down">
+          <h2 class="text-3xl font-bold">Prestasi</h2>
+          <div class="w-16 h-1 bg-red-500 mx-auto rounded-full mt-2"></div>
+        </div>
+        <div
+          class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3"
+          data-aos="fade-up"
+          data-aos-delay="100"
+        >
+          <div
+            class="bg-white/5 rounded-2xl p-6 flex flex-col gap-3 shadow-lg hover:scale-[1.02] transition"
+          >
+            <div class="flex justify-between items-start">
+              <div>
+                <h3 class="text-lg font-semibold">
+                  Juara di Banyak Kompetisi Game
+                </h3>
+                <div class="text-xs uppercase tracking-wider text-gray-400">
+                  Esport Nasional
+                </div>
+              </div>
+              <div class="text-2xl">🏅</div>
+            </div>
+            <p class="text-sm text-gray-200 flex-grow">
+              Menang dalam lomba Esport Nasional.
+            </p>
+            <div class="text-xs text-gray-400">12 April 2024</div>
+          </div>
+          <div
+            class="bg-white/5 rounded-2xl p-6 flex flex-col gap-3 shadow-lg hover:scale-[1.02] transition"
+            data-aos="fade-up"
+            data-aos-delay="80"
+          >
+            <div class="flex justify-between items-start">
+              <div>
+                <h3 class="text-lg font-semibold">Nilai Rapor Terbaik</h3>
+                <div class="text-xs uppercase tracking-wider text-gray-400">
+                  Akademik / 2024
+                </div>
+              </div>
+              <div class="text-2xl">📚</div>
+            </div>
+            <p class="text-sm text-gray-200 flex-grow">
+              Rata-rata nilai 9.0 di semester ganjil dengan predikat A.
+            </p>
+            <div class="text-xs text-gray-400">September 2024</div>
+          </div>
+          <div
+            class="bg-white/5 rounded-2xl p-6 flex flex-col gap-3 shadow-lg hover:scale-[1.02] transition"
+            data-aos="fade-up"
+            data-aos-delay="160"
+          >
+            <div class="flex justify-between items-start">
+              <div>
+                <h3 class="text-lg font-semibold">Nilai Rapor Terbaik</h3>
+                <div class="text-xs uppercase tracking-wider text-gray-400">
+                  Akademik / 2025
+                </div>
+              </div>
+              <div class="text-2xl">📚</div>
+            </div>
+            <p class="text-sm text-gray-200 flex-grow">
+              Rata-rata nilai 8.7 di semester ganjil dengan predikat A.
+            </p>
+            <div class="text-xs text-gray-400">September 2024</div>
+          </div>
+          <div
+            class="bg-white/5 rounded-2xl p-6 flex flex-col gap-3 shadow-lg hover:scale-[1.02] transition"
+            data-aos="fade-up"
+            data-aos-delay="160"
+          >
+            <div class="flex justify-between items-start">
+              <div>
+                <h3 class="text-lg font-semibold">Juara Pada Bidang Desain</h3>
+                <div class="text-xs uppercase tracking-wider text-gray-400">
+                  Proyek / 2022 - Sekarang
+                </div>
+              </div>
+              <div class="text-2xl">🌐</div>
+            </div>
+            <p class="text-sm text-gray-200 flex-grow">
+              Membuat desain dengan Canva, Alight Motion, Corel, dan Figma.
+            </p>
+            <div class="text-xs text-gray-400">Juni 2025</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projek -->
+      <section id="Projek" class="space-y-8">
+        <div class="text-center" data-aos="fade-down">
+          <h2 class="text-3xl font-bold">Projek</h2>
+          <div class="w-16 h-1 bg-red-500 mx-auto rounded-full mt-2"></div>
+          <p class="text-gray-300 mt-2">
+            Beberapa karya yang pernah aku kerjakan.
+          </p>
+        </div>
+        <div
+          class="grid gap-6 sm:grid-cols-2 lg:grid-cols-4"
+          data-aos="fade-up"
+          data-aos-delay="100"
+        >
+          <div
+            class="bg-white/5 rounded-2xl p-5 flex flex-col h-full shadow-md hover:shadow-lg transition"
+          >
+            <div
+              class="inline-block text-xs uppercase tracking-wide bg-red-600/20 text-red-300 rounded-full px-3 py-1 mb-2"
+            >
+              Wiki Game
+            </div>
+            <h4 class="font-semibold text-lg">Wiki Guardian Tales</h4>
+            <p class="text-sm flex-grow mt-1">
+              Membangun wiki khusus untuk Guardian Tales menggunakan Vue dengan
+              struktur bersih dan navigasi mudah.
+            </p>
+            <a
+              href="#"
+              class="mt-3 text-red-400 font-medium text-sm inline-flex items-center gap-1"
+              >Lihat lebih →</a
+            >
+          </div>
+          <div
+            class="bg-white/5 rounded-2xl p-5 flex flex-col h-full shadow-md hover:shadow-lg transition"
+          >
+            <div
+              class="inline-block text-xs uppercase tracking-wide bg-red-600/20 text-red-300 rounded-full px-3 py-1 mb-2"
+            >
+              Desain
+            </div>
+            <h4 class="font-semibold text-lg">GFX Retro & Streetwear</h4>
+            <p class="text-sm flex-grow mt-1">
+              Karya visual untuk komunitas dengan estetika retro, Y2K, dan
+              streetwear.
+            </p>
+            <a
+              href="#"
+              class="mt-3 text-red-400 font-medium text-sm inline-flex items-center gap-1"
+              >Lihat lebih →</a
+            >
+          </div>
+          <div
+            class="bg-white/5 rounded-2xl p-5 flex flex-col h-full shadow-md hover:shadow-lg transition"
+          >
+            <div
+              class="inline-block text-xs uppercase tracking-wide bg-red-600/20 text-red-300 rounded-full px-3 py-1 mb-2"
+            >
+              Visual Novel
+            </div>
+            <h4 class="font-semibold text-lg">Prototipe Fantasi</h4>
+            <p class="text-sm flex-grow mt-1">
+              Cerita visual novel bertema renungan dan magis dengan karakter
+              kuat.
+            </p>
+            <a
+              href="#"
+              class="mt-3 text-red-400 font-medium text-sm inline-flex items-center gap-1"
+              >Lihat lebih →</a
+            >
+          </div>
+          <div
+            class="bg-white/5 rounded-2xl p-5 flex flex-col h-full shadow-md hover:shadow-lg transition"
+          >
+            <div
+              class="inline-block text-xs uppercase tracking-wide bg-red-600/20 text-red-300 rounded-full px-3 py-1 mb-2"
+            >
+              Web
+            </div>
+            <h4 class="font-semibold text-lg">Landing Page Personal</h4>
+            <p class="text-sm flex-grow mt-1">
+              Halaman personal dengan scroll halus dan fokus konten.
+            </p>
+            <a
+              href="#"
+              class="mt-3 text-red-400 font-medium text-sm inline-flex items-center gap-1"
+              >Lihat lebih →</a
+            >
+          </div>
+        </div>
+      </section>
+
+      <!-- Sosial -->
+      <section class="space-y-4" data-aos="fade-up">
+        <div class="text-center">
+          <h2 class="text-2xl font-bold">Sosial</h2>
+        </div>
+        <div class="flex flex-wrap justify-center gap-4">
+          <a
+            href="#"
+            class="flex items-center gap-2 px-4 py-2 bg-white/5 rounded-xl text-sm hover:bg-white/10 transition"
+          >
+            <img
+              src="https://img.icons8.com/ios-filled/24/twitter.png"
+              alt="Twitter"
+              class="w-5 h-5"
+            />
+            @topantibonaci
+          </a>
+          <a
+            href="#"
+            class="flex items-center gap-2 px-4 py-2 bg-white/5 rounded-xl text-sm hover:bg-white/10 transition"
+          >
+            <img
+              src="https://img.icons8.com/ios-filled/24/instagram-new.png"
+              alt="Instagram"
+              class="w-5 h-5"
+            />
+            @fatannurrizqi
+          </a>
+          <a
+            href="#"
+            class="flex items-center gap-2 px-4 py-2 bg-white/5 rounded-xl text-sm hover:bg-white/10 transition"
+          >
+            <img
+              src="https://img.icons8.com/ios-filled/24/twitter.png"
+              alt="Twitter"
+              class="w-5 h-5"
+            />
+            @topantibonaci
+          </a>
+          <a
+            href="https://github.com/ReNaLA-OMAYgyat"
+            class="flex items-center gap-2 px-4 py-2 bg-white/5 rounded-xl text-sm hover:bg-white/10 transition"
+          >
+            <img
+              src="https://img.icons8.com/ios-filled/24/github.png"
+              alt="GitHub"
+              class="w-5 h-5"
+            />
+            @FatanTheCopyBoy
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="mt-16 py-10 text-sm">
+      <div
+        class="max-w-5xl mx-auto flex flex-col md:flex-row justify-between gap-6 px-4"
+      >
+        <div class="space-y-1">
+          <div class="font-semibold text-base">@FatanTheCopyBoy</div>
+          <div class="text-gray-400">
+            Karya &amp; konten dibuat dengan cinta.
+          </div>
+        </div>
+        <div class="flex flex-wrap gap-5">
+          <a href="/privacy" class="hover:underline">Privacy Policy</a>
+          <a href="/terms" class="hover:underline">Terms of Service</a>
+          <a href="/contact" class="hover:underline">Contact</a>
+          <a href="/sitemap" class="hover:underline">Sitemap</a>
+          <a href="/accessibility" class="hover:underline">Aksesibilitas</a>
+        </div>
+        <div class="text-right md:text-left flex flex-col gap-1">
+          <div class="text-gray-400">
+            &copy; <span id="year"></span> @FatanTheCopyBoy. All rights
+            reserved.
+          </div>
+          <div class="text-gray-400">Made with purpose & simplicity.</div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- AOS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init({
+        duration: 700,
+        easing: "ease-out-cubic",
+        once: true,
+        mirror: false,
+      });
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>

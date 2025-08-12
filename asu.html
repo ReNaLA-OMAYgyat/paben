@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>UI/UX</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"
+      crossorigin="anonymous"
+    />
+  </head>
+  <body class="bg-gray-800 min-h-screen flex items-center justify-center p-6">
+    <div class="bg-white rounded-lg shadow-xl w-full max-w-md">
+      <!-- Navbar -->
+      <nav
+        class="bg-gray-400 rounded-t-lg px-6 py-4 flex items-center justify-between"
+      >
+        <div class="flex items-center space-x-3 text-lg">
+          <span class="font-bold select-none">FRL</span>
+          <i class="fas fa-user-circle animate-spin"></i>
+        </div>
+        <ul class="flex space-x-6 text-gray-800 font-semibold text-sm">
+          <li>
+            <button
+              type="button"
+              onclick="showSection('profile')"
+              class="hover:text-gray-600"
+            >
+              PROFILE
+            </button>
+          </li>
+          <li>
+            <button
+              type="button"
+              onclick="showSection('bio')"
+              class="hover:text-gray-600"
+            >
+              BIO
+            </button>
+          </li>
+          <li>
+            <button
+              type="button"
+              onclick="showSection('prestasi')"
+              class="hover:text-gray-600"
+            >
+              PRESTASI
+            </button>
+          </li>
+          <li>
+            <button
+              type="button"
+              onclick="showSection('contact')"
+              class="hover:text-gray-600"
+            >
+              CONTACT
+            </button>
+          </li>
+        </ul>
+      </nav>
+
+      <!-- PROFILE Section -->
+      <div
+        id="profile-section"
+        class="flex flex-col items-center p-8 space-y-6"
+      >
+        <!-- Avatar -->
+        <div
+          class="bg-gray-300 rounded-full w-32 h-32 flex items-center justify-center"
+        >
+          <i class="fas fa-user fa-6x text-black"></i>
+        </div>
+        <h2 class="font-bold text-2xl">M.FARREL RP</h2>
+        <!-- Divider -->
+        <hr class="w-full border-gray-300" />
+      </div>
+
+      <!-- BIO Section -->
+      <div id="bio-section" class="hidden flex flex-col items-center p-8">
+        <!-- Profile Photo -->
+        <div class="flex justify-center mb-4">
+          <div
+            class="relative w-32 h-32 rounded-full overflow-hidden shadow-lg ring-4 ring-white hover:ring-pink-400 transition duration-300"
+          >
+            <img
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9C1BUvfrX1LsWkdzsYKPFm4Dk6Jk_0WUTIg&s"
+              alt="Foto Aku"
+              class="w-full h-full object-cover"
+            />
+          </div>
+        </div>
+        <!-- Biodata Elegan -->
+        <div
+          class="w-full mt-4 p-4 border border-gray-300 rounded-lg bg-gray-50 space-y-4 shadow-sm"
+        >
+          <h2
+            class="text-xl font-semibold text-gray-800 text-center underline mb-4"
+          >
+            Biodata
+          </h2>
+          <div class="flex items-center space-x-3">
+            <i class="fas fa-user text-gray-600"></i>
+            <p class="text-gray-800">
+              <span class="font-semibold">Nama:</span> M.farrel raihan p
+            </p>
+          </div>
+          <div class="flex items-center space-x-3">
+            <i class="fas fa-birthday-cake text-gray-600"></i>
+            <p class="text-gray-800">
+              <span class="font-semibold">Tanggal Lahir:</span> 11 Maret 2009
+            </p>
+          </div>
+          <div class="flex items-center space-x-3">
+            <i class="fas fa-map-marker-alt text-gray-600"></i>
+            <p class="text-gray-800">
+              <span class="font-semibold">Alamat:</span> Bandung, Jawa Barat
+            </p>
+          </div>
+          <div class="flex items-center space-x-3">
+            <i class="fas fa-heart text-gray-600"></i>
+            <p class="text-gray-800">
+              <span class="font-semibold">Hobi:</span> Ngoding, Desain, Musik
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- PRESTASI Section -->
+      <div id="prestasi-section" class="hidden flex flex-col items-center p-8">
+        <div
+          class="w-full mt-6 p-4 border border-yellow-300 rounded-lg bg-yellow-50 space-y-4 shadow-sm"
+        >
+          <h2
+            class="text-xl font-semibold text-yellow-800 text-center underline mb-4"
+          >
+            Prestasi
+          </h2>
+          <ul class="list-disc list-inside text-yellow-900 space-y-2">
+            <li>
+              <i class="fas fa-star text-yellow-500 mr-2"></i>Juara 1
+              pengangguran
+            </li>
+            <li>
+              <i class="fas fa-star text-yellow-500 mr-2"></i>Juara 1 Mc Gogo
+            </li>
+            <li>
+              <i class="fas fa-star text-yellow-500 mr-2"></i>membaca mawha
+              sehari 50cpt
+            </li>
+            <li><i class="fas fa-star text-yellow-500 mr-2"></i>Introvet</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- CONTACT Section -->
+      <div id="contact-section" class="hidden flex flex-col items-center p-8">
+        <div
+          class="w-full mt-6 p-4 border border-blue-300 rounded-lg bg-blue-50 space-y-4 shadow-sm"
+        >
+          <h2
+            class="text-xl font-semibold text-blue-800 text-center underline mb-4"
+          >
+            Contact
+          </h2>
+          <div class="flex items-center space-x-3">
+            <i class="fas fa-envelope text-blue-600"></i>
+            <p class="text-blue-900">farel11032009@gmail.com</p>
+          </div>
+          <div class="flex items-center space-x-3">
+            <i class="fas fa-phone-alt text-blue-600"></i>
+            <p class="text-blue-900">+62 896-6828-7340</p>
+          </div>
+          <div class="flex items-center space-x-3">
+            <i class="fab fa-instagram text-pink-500"></i>
+            <a
+              href="https://instagram.com/farel11032009/"
+              class="text-blue-900 hover:underline"
+              target="_blank"
+              rel="noopener noreferrer"
+              >@Farel</a
+            >
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- JavaScript untuk toggle section -->
+    <script>
+      function showSection(section) {
+        const sections = ["profile", "bio", "prestasi", "contact"];
+        sections.forEach((id) => {
+          const el = document.getElementById(id + "-section");
+          if (el) el.classList.add("hidden");
+        });
+        const toShow = document.getElementById(section + "-section");
+        if (toShow) toShow.classList.remove("hidden");
+      }
+      // Tampilkan profile default
+      showSection("profile");
+    </script>
+  </body>
+</html>
